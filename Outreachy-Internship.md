@@ -30,4 +30,4 @@ Applicants should have some knowledge of how web requests operate, Javascript, a
 
 Privacy Badger is a browser addon for Firefox and Chrome which automatically blocks advertisers and other third-party trackers from secretly tracking where you go and what pages you look at on the web. It's currently only built for desktop Chrome and Firefox. The goal of this project will be to re-implement the existing Privacy Badger code base as a standalone app for a mobile OS (Android or iOS), and/or re-implement it as an addon for a mobile client (mobile Safari or Firefox for Android), and/or work on creating a new UI for the new mobile Privacy Badger.
 
-Mentor: Noah Swartz
+Mentor: [Noah Swartz](https://github.com/SwartzCr)
