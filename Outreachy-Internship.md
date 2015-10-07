@@ -29,9 +29,9 @@ Applicants should have some knowledge of how web requests operate, Javascript, a
 
 When applying you should:
   1. Read through the Privacy Badger Readme and design documents ([Implementation](https://github.com/EFForg/privacybadgerchrome/blob/master/doc/IMPLEMENTATION.md) and [Design And Roadmap](https://github.com/EFForg/privacybadgerchrome/blob/master/doc/DESIGN-AND-ROADMAP.md))  
-2. Join the IRC channel #PrivacyBadger on irc.oftc.net and express your interest via email to noah@eff.org  
-3. Take on a small coding task. This can be an open issue (especially one labeled 'Good Volunteer Task'), or a new unit test. If you need advice on a good one feel free to ask us on IRC or via email  
-4. Once the task is completed send an email to noah@eff.org detailing:  
+  2. Join the IRC channel #PrivacyBadger on irc.oftc.net and express your interest via email to noah@eff.org  
+  3. Take on a small coding task. This can be an open issue (especially one labeled 'Good Volunteer Task'), or a new unit test. If you need advice on a good one feel free to ask us on IRC or via email  
+  4. Once the task is completed send an email to noah@eff.org detailing:  
 * Your coding experience - past projects and language familiarity - and if you've had any mobile development experience
 * A paragraph describing why Privacy Badger or broader EFF issues interest you
 * An outline of your availability for the project, incorporating the expected 40 hrs per week from the 7th December 2015 to the 7th March 2016.
