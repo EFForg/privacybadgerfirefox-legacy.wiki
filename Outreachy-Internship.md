@@ -11,6 +11,8 @@ Outreachy helps people from groups underrepresented in free and open source soft
 
 The current round of internships is open internationally to women (cis and trans), trans men, and genderqueer people. Additionally, it's open to residents and nationals of the United States of any gender who are Black/African American, Hispanic/Latin@, American Indian, Alaska Native, Native Hawaiian, or Pacific Islander. We are planning to expand the program to more participants from underrepresented backgrounds in the future.
 
+Official information is at: https://wiki.gnome.org/Outreachy/#Eligibility
+
 ## How can I learn more?
 * You can learn more about Privacy Badger at https://eff.org/privacybadger
 * You can look at the code for the Chrome and Firefox versions (respectively) at https://github.com/EFForg/privacybadgerchrome https://github.com/EFForg/privacybadgerfirefox
@@ -19,7 +21,7 @@ The current round of internships is open internationally to women (cis and trans
 * or just reach out to noah@eff.org directly
 
 ## How To Apply:
-The application process is described in detail here: https://wiki.gnome.org/OutreachProgramForWomen#Send_in_an_Application
+The application process is described in detail here: https://wiki.gnome.org/Outreachy#Submit_an_Application
 
 The application process is highly collaborative and requires that you make a small contribution and communicate with project mentors. Once accepted you will be expected to work full time on the project; please mention any pre-planned time off in your application. Interns will work remotely, but will be expected to be responsive throughout the application process and internship.
 
